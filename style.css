@@ -1,0 +1,33 @@
+/* Makes sizing predictable: padding and border stay inside width */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #eaeaeb;
+  color: #222222;
+  margin: 0;
+  padding: 20px;
+}
+
+header, footer {
+  text-align: center;
+  padding: 16px;
+}
+
+nav a {
+  margin: 0 10px;
+  color: #000ecc;
+  text-decoration: none;
+}
+
+/* Each .card is a box with space inside (padding), an edge (border), and space outside (margin) */
+.card {
+  background-color: #ffffff;
+  border: 2px solid #cccccc;
+  border-radius: 8px;
+  padding: 20px;   /* Space INSIDE the border */
+  margin: 16px auto; /* Space OUTSIDE the border (auto centers it) */
+  max-width: 600px;
+}
